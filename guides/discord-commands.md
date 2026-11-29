@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Discord Slash Commands
-description: "Learn how to use Bracket Control Discord slash commands for tournament creation, team registration, score reporting, standings and server command synchronization."
+description: "Use Bracket Control Discord slash commands to create tournaments, register teams, report scores, browse brackets and standings, and synchronise commands."
 permalink: /guides/discord-commands/
 ---
 # Discord Slash Commands
