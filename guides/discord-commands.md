@@ -6,7 +6,7 @@ permalink: /guides/discord-commands/
 ---
 # Discord Slash Commands
 
-This guide applies to the global commands introduced in application PR #167 once the production release is verified. Commands are available in connected Discord servers, subject to server permissions. They are not available in direct messages.
+Global commands are included in the verified production release. They are available in connected Discord servers, subject to server permissions, and are not available in direct messages.
 
 ## Available commands
 

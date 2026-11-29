@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Cookie Notice
-description: "Cookie Notice for Bracket Control by Dev Dyl NZ explaining essential Discord authentication session cookies, OAuth state protection and browser session storage."
+description: "Understand Bracket Control sign-in cookies, browser storage, optional analytics choices, withdrawal and the verified Google Analytics data retention settings."
 permalink: /legal/cookies/
 ---
 # Cookie Notice
@@ -32,6 +32,8 @@ Google Analytics is currently off in production. If enabled after acceptance, th
 If you opt in after activation, Google may use analytics cookies or similar browser identifiers to distinguish visits and process measurement requests outside New Zealand. Bracket Control's page-view data uses general route labels and does not include Discord identifiers, account details, private tournament or team information, sign-in tokens or sensitive URL parameters. We do not use this feature for advertising. Withdrawal stops future collection but does not delete events already sent to Google. Browser controls also let you clear site data and cookies.
 
 See the [Privacy Policy]({{ '/legal/privacy/' | relative_url }}) for information about providers, overseas handling and how to contact us about your rights.
+
+The analytics choice is stored in `localStorage` as `bracket-control.analytics` until you change it or clear site data. The Google configuration reviewed on 29 November 2026 retains event data for **2 months** and user data for **14 months**, with the user retention period reset on new user activity. These settings apply to data associated with cookies or identifiers; they do not set the lifetime of browser cookies or most aggregated reports. Automatic page views, history tracking, interaction measurement, user-provided data detection, Google signals, granular location/device collection and advertising personalisation are disabled. Production collection remains off.
 
 ## Discord and hosting providers
 
