@@ -28,7 +28,7 @@ Choose **Tournament type** first:
 
 
 1. Enter **Tournament name**.
-2. Choose **Bracket format**. The release preview below covers Single Elimination, Double Elimination, Round Robin, Swiss, Free For All and Leaderboard. Existing production controls remain available until the coordinated release.
+2. Choose **Bracket format**: Single Elimination, Double Elimination, Round Robin, Swiss, Free For All or Leaderboard. See the formats and stages reference below.
 3. Set **Maximum approved teams**, from 2 to 16.
 4. For Standard Team, choose **Division (optional)** if you group teams by skill. Drafts stay independent of divisions.
 5. Check **Repeat this tournament weekly** if you want recurring events. Clear it for a one-time event.
@@ -70,6 +70,16 @@ A best-of-three match needs two game wins; best-of-five needs three. With the de
 
 Use **Matches & results** to record results or review disputes. Use **Discord & publishing** for bracket images, team lists and announcements. Creating a tournament does not publish every tournament's messages. See [Match results]({{ '/guides/match-results/' | relative_url }}).
 
+## Automatic Discord scheduled events
+
+New public tournaments with a future start automatically queue a native Discord Scheduled Event in their connected server. This also applies to tournaments created through `/tournament create` and automatically created recurring weeks. The bot needs Discord's **Create Events** permission; a voice channel is not required.
+
+Open **Manage Tournament → Discord & publishing → Discord event** to review the last known synchronisation status, open the event, refresh its status or request synchronisation. Existing future public tournaments can be linked from this panel; older events are not backfilled automatically. If permissions are missing, ask a server administrator to grant Create Events to the bot and retry synchronisation.
+
+Rescheduling a linked tournament updates its event. Cancellation, completion, deletion and changes to private visibility are reconciled by the existing worker. Private or unpublished tournaments do not create public events. A missing previously linked event is reported rather than silently replaced.
+
+Discord's **Interested** or RSVP response and Discord event notifications do not register a team or confirm attendance in Bracket Control. Continue using the normal registration and captain check-in steps.
+
 ## Example screens
 
 These earlier illustrations may show removed acceptance fields. Follow the current instructions above.
@@ -88,9 +98,9 @@ These earlier illustrations may show removed acceptance fields. Follow the curre
 The [original Creating Tournaments PDF]({{ '/assets/guides/tournament-creation/Bracket_Control_Tournament_Creation_User_Guide.pdf' | relative_url }}) remains available. Use this page for current instructions where older screenshots differ.
 
 
-## Competition formats and stages (release preview)
+## Competition formats and stages
 
-These controls are prepared for the coordinated application release. Their presence in this guide does not mean the production application has been updated.
+These controls are included in the verified production release. Existing tournaments retain their stored competition structure and results.
 
 Choose **Single Stage Tournament** to use one format throughout, or **Two Stage Tournament** to run groups followed by a final stage. Registration type (Standard Team or Draft) is separate from competition stages.
 
