@@ -105,6 +105,14 @@ See [Match results]({{ '/guides/match-results/' | relative_url }}). Confirmed sc
 
 Publishing applies to the selected tournament. Check its destination rather than assuming server defaults always apply.
 
+### Send an announcement or tournament recap
+
+For a recap, open **Server announcements**, choose **Post-tournament recap**, and select a completed tournament. Preview the message and confirm **Send to Discord**. An equivalent recap cannot be queued while it is waiting, processing, or awaiting confirmation for the same tournament and channel. You can intentionally send it again after the earlier delivery finishes.
+
+Before queuing, Bracket Control checks that the bot can use the selected Discord channel. A public tournament can use a permitted public channel. A private tournament needs a staff-only text channel hidden from ordinary members. Unpublished tournaments cannot send announcements. Bracket Control checks tournament publishing permissions again at delivery.
+
+In **Recent announcement deliveries**, choose **Cancel** next to an eligible queued delivery and confirm. The cancelled entry stays in the history and will not retry. A delivery already processing, sent, or awaiting confirmation cannot be cancelled. If delivery is uncertain, check the Discord channel before posting another copy. For blocked delivery, follow the reason shown beside the entry to choose another channel, fix the bot's permissions, reconnect it, or wait for Discord to recover.
+
 Draft tournaments use the same Teams List PNG, showing team names, captains, five starters and substitutes. With automatic images enabled, the first post follows draft completion, roster approval and its team voice rooms being ready. Later approved roster changes update the existing message. See [Draft tournaments]({{ '/guides/drafts/' | relative_url }}) for setup and refresh steps.
 
 For optional skill groups, see [Divisions]({{ '/guides/divisions/' | relative_url }}). For cancellation, history and other tasks, see the [Complete user guide]({{ '/guides/user-guide/' | relative_url }}) or [Troubleshooting]({{ '/troubleshooting/' | relative_url }}).
