@@ -6,21 +6,21 @@ permalink: /legal/player-notice/
 ---
 # Player Information Notice
 
-**Published and effective: 24 October 2026** · Version `2026-10-24`
+**Effective date 4 December 2026** · Version 2026-12-04
 
-Bracket Control is operated by **Dev Dyl NZ — Trading as Bracket Control**, a New Zealand sole trader (NZBN **9429054041851**). Dev Dyl NZ and Bracket Control are trading names of the same operator, not separate legal entities.
+Bracket Control is operated by Dev Dyl NZ, a New Zealand sole trader (NZBN 9429054041851).
 
-Business website: [devdylnz.com](https://devdylnz.com). Application: [app.devdylnz.com/app/](https://app.devdylnz.com/app/). Privacy: [privacy@devdylnz.com](mailto:privacy@devdylnz.com). Legal: [legal@devdylnz.com](mailto:legal@devdylnz.com).
+Contact address: 1303 Papamoa Beach Road, Papamoa, 3118, New Zealand. Business website: [devdylnz.com](https://devdylnz.com). Application: [app.devdylnz.com/app/](https://app.devdylnz.com/app/). Privacy Officer — Dev Dyl NZ: [privacy@devdylnz.com](mailto:privacy@devdylnz.com). Legal: [legal@devdylnz.com](mailto:legal@devdylnz.com).
 
 ## Why you may receive this notice
 
-A captain, tournament organiser or authorised administrator may have supplied your information without you signing in. Information may also come from authorised imports, recurring registrations, Discord account/member checks or account and voice-presence information in a configured draft waiting room. This feature does not record voice conversations.
+A captain, tournament organiser or authorised administrator may have supplied your information without you signing in. Information may also come from authorised imports, recurring registrations, Discord account/member checks or account and voice-presence information in a configured draft waiting room. Configured voice features may create team channels or move members; the reviewed feature does not record voice conversations.
 
 The notice or person sharing it should identify the hosting server, tournament, team/draft pool and actual source. If that context is missing or wrong, ask the sender or contact privacy@devdylnz.com. Opening this public page does not itself mean your roster information has been collected.
 
 ## Information and purposes
 
-Depending on participation, we may handle gaming tags, Discord IDs, usernames/display names or nicknames, available avatars, relevant membership/verification information, team/roster membership, draft presence and picks, attendance, scores, standings, results, disputes and permitted match evidence. We retain relevant captain declarations, rules/legal versions, notification attempts/outcomes and any optional receipt or Discord-contact permission.
+Depending on participation, we may handle gaming tags, Discord IDs, usernames/display names or nicknames, available avatars, relevant membership/verification information, team/roster membership, draft presence and picks, attendance, scores, standings, results, disputes and permitted match evidence. We retain applicable historical declarations and rules/legal versions, notification attempts/outcomes and optional receipt/contact-permission evidence. The current website may record your own authenticated Terms choice and privacy acknowledgements; tournament entry does not create a new captain declaration.
 
 We use necessary information for registration and account verification, tournament/draft administration, roster approval, matches and results, privacy information and rights requests, security and accountability. We do not assert a statutory power compelling you to supply tournament information.
 
@@ -32,17 +32,17 @@ If search cannot find the right account, verified Discord User ID entry is a fal
 
 Providing information remains a choice, but missing necessary tags or verified account associations can prevent that registration. These are product requirements, not a claim that a law requires ID submission.
 
-Each tournament has its own published rules, separate from Bracket Control's Terms. The applicable exact version should accompany the competition information. Authoritative stored text and earlier versions are preserved; supplementary external content is not captured or verified. Recurring occurrences have their own snapshots. A captain's single statement records their own acceptance and what they supplied and were told; it does not record separate acceptance by you.
+Tournament rules are optional information, separate from Bracket Control’s Terms. Organisers communicate and administer their rules. A roster entry, draft selection, recurring attendance or captain statement does not itself establish that you accepted a contract. The website’s optional review dialog separates Terms agreement from privacy acknowledgements. Anonymous choices remain in that browser; authenticated submissions are recorded against the account. Neither kind of privacy acknowledgement permits unrelated processing.
 
 ## Access, recipients and public information
 
-Authorised captains and organisers access information needed for their community roles. Dev Dyl NZ and authorised support/privacy personnel use information needed to operate the service and handle requests. Discord, Cloudflare, Railway, GitHub Pages for documentation, email and relevant security/recovery providers support these activities and may process information overseas. Actual provider arrangements and safeguards are assessed; contact us about your circumstances.
+Authorised captains and organisers access information needed for their community roles. Dev Dyl NZ and authorised support/privacy personnel use information needed to operate the service and handle requests. Discord, Cloudflare, Railway, GitHub Pages for documentation, email and relevant security/recovery providers support these activities and may process information overseas. Contact us about a provider or your circumstances. App page loads can also contact Google Fonts and Cloudflare performance/security services; see the Cookie Notice. See the [Support Ticket Privacy Disclosure](https://docs.devdylnz.com/legal/support-tickets/) for ticket archives and optional closure messages.
 
 Team names, gaming tags, approved rosters, brackets, scores, standings, results and historical placements may be public on authorised tournament pages or selected Discord channels. Spectators outside the hosting server may see them and keep copies. Web and Discord visibility are separate. This feature does not publish Discord IDs, private notices or agreement/delivery histories as public tournament records.
 
 ## Privacy notices and choices
 
-Where enabled, your private notice is available through an authenticated Bracket Control account with the matching Discord identity. Availability does not establish receipt. Discord privacy DMs require your own explicit permission and separately enabled, permitted delivery; your captain cannot opt you in. Initial-release Discord privacy DMs are disabled. Permission can be withdrawn in account privacy controls for future attempts; this does not remove earlier messages or resend old notices automatically.
+Where enabled, your private notice is available through an authenticated Bracket Control account with the matching Discord identity. Availability does not establish receipt. Discord privacy DMs require your own explicit permission and separately enabled, permitted delivery; your captain cannot opt you in. We check that Discord confirms the private destination belongs to the intended account before sending. Saving a preference does not establish that a notice was received. Permission can be withdrawn in account privacy controls for future attempts; this does not remove earlier messages or resend old notices automatically.
 
 Blocks, opt-outs, unavailable accounts and provider errors may prevent delivery. Captains or organisers may therefore supply this information through an appropriate existing channel and declare that they did so. That declaration does not independently prove delivery. Dev Dyl NZ oversees outstanding notices and retains its own applicable responsibilities.
 
@@ -57,5 +57,3 @@ We retain information for justified operation, history, disputes, accountability
 The product minimum is 13+, subject to higher applicable legal or Discord requirements. Discord sign-in does not verify age. We do not routinely collect birth dates or identity documents or introduce parental verification through this feature. Other local requirements may apply; no worldwide compliance claim is made.
 
 Read the [Terms of Service](https://docs.devdylnz.com/legal/terms/) and [Cookie Notice](https://docs.devdylnz.com/legal/cookies/) alongside the applicable tournament rules.
-
-[Previous version: 22 October 2026](https://docs.devdylnz.com/legal/versions/2026-10-22/player-notice/).

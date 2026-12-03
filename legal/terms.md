@@ -1,16 +1,16 @@
 ---
 layout: default
 title: Terms of Service
-description: "Terms of Service for Bracket Control by Dev Dyl NZ covering Discord accounts, tournament rules, captain declarations, match score evidence and acceptable use."
+description: "Terms of Service for Bracket Control by Dev Dyl NZ covering Discord accounts, tournament rules, captain registration, match score evidence and acceptable use."
 permalink: /legal/terms/
 ---
 # Terms of Service
 
-**Published and effective: 24 October 2026** · Version `2026-10-24`
+**Effective date 4 December 2026** · Version 2026-12-04
 
-Bracket Control is operated by **Dev Dyl NZ — Trading as Bracket Control**, a New Zealand sole trader (NZBN **9429054041851**). Dev Dyl NZ and Bracket Control are trading names of the same operator, not separate legal entities.
+Bracket Control is operated by Dev Dyl NZ, a New Zealand sole trader (NZBN 9429054041851).
 
-Business website: [devdylnz.com](https://devdylnz.com). Application: [app.devdylnz.com/app/](https://app.devdylnz.com/app/). Privacy: [privacy@devdylnz.com](mailto:privacy@devdylnz.com). Legal: [legal@devdylnz.com](mailto:legal@devdylnz.com).
+Contact address: 1303 Papamoa Beach Road, Papamoa, 3118, New Zealand. Business website: [devdylnz.com](https://devdylnz.com). Application: [app.devdylnz.com/app/](https://app.devdylnz.com/app/). Privacy Officer — Dev Dyl NZ: [privacy@devdylnz.com](mailto:privacy@devdylnz.com). Legal: [legal@devdylnz.com](mailto:legal@devdylnz.com).
 
 ## 1. Service and accounts
 
@@ -22,45 +22,39 @@ Keep your account and private registration links secure. Use only access granted
 
 ## 2. Tournament rules and organisers
 
-These platform Terms are separate from each tournament's published competition rules. Authorised organisers enter complete rules text in Create Tournament and can preview it before creation. Organisers are responsible for the accuracy, completeness, lawful content and deliberate publication of their rules, sporting eligibility, scheduling, team administration and competition dispute processes.
+Platform Terms and tournament competition rules serve different purposes. Tournament rules are optional information in the current application. Organisers communicate and administer their competition rules, sporting eligibility, scheduling and disputes. Bracket Control does not require each player to accept those rules before registration, roster approval, attendance, draft selection or match operations.
 
-The stored full text is authoritative. Each published revision is immutable; optional HTTPS links are supplementary and their external content is not captured or independently verified. Started, completed and cancelled tournament rules are locked. Earlier versions and related agreements are preserved.
+Where rules are supplied, stored versions and recurring-occurrence snapshots remain available under the applicable rules workflow. Supplementary links are external material. Organisers should identify the applicable rules clearly and explain changes; a roster or attendance action does not itself establish contractual acceptance.
 
-Recurring series may supply a rules template, but every occurrence receives its own snapshot. Template changes affect newly generated occurrences. Applying updated rules to an existing future occurrence requires an explicit organiser action and creates a new version. Changing rules does not rewrite earlier acceptance, approved rosters or results.
-
-Bracket Control supplies tools and does not ordinarily act as tournament promoter, prize guarantor, escrow provider or sporting adjudicator. Organisers are responsible for competition decisions and lawful external payment/prize arrangements. Competition rules cannot remove rights that cannot lawfully be excluded. These provisions do not transfer the operator's own legal or privacy duties to organisers.
+Bracket Control provides tools and does not ordinarily act as tournament promoter, prize guarantor, escrow provider or sporting adjudicator. These descriptions do not transfer the operator’s own responsibilities to organisers. Mandatory rights remain unaffected.
 
 ## 3. Captain registration
 
-Provide accurate team and player information and keep relevant roster information current. Have an appropriate basis to supply another person's information and do not submit unnecessary private details.
+Provide accurate team and player information, keep relevant roster details current and have an appropriate basis to supply another person’s information. Do not submit unnecessary private details. Share the Player Information Notice and relevant competition information with teammates and help resolve missing or incorrect notices.
 
-For new captain-managed submissions in explicitly activated tournaments, the captain uses Discord sign-in, selects teammates from the hosting server and actively selects one initially unchecked declaration accepting these Terms and the exact published tournament rules. The captain must share those documents and the Player Information Notice with each listed teammate and truthfully report their stated willingness to participate. Do not make a declaration you cannot truthfully make; contact the organiser about an authorised alternative.
+In activated captain-managed workflows, Discord sign-in associates the captain’s account; teammate selection or verified ID lookup associates each selected account. Gaming tags can be edited separately. Membership checks establish relevant account membership, not real-world identity, age, legal capacity or authority to bind someone else. Historical and authorised organiser/import/draft workflows may follow different policies or lack IDs.
 
-The declaration is:
+Submitting a roster records registration. We do not rely on that action as a teammate’s agreement. Any individual agreement or authority to act for another person must be established separately.
 
-> I have read and agree to Bracket Control's Terms of Service and this tournament's published rules. I confirm that I have shared those documents and the Player Information Notice with each listed teammate, and that they have told me they agree to participate. I am responsible for the accuracy of this declaration; it does not record separate acceptance by my teammates.
-
-This records the captain's own acceptance and attestation. It does not establish separate teammate contractual acceptance, authority to bind them, legal capacity or parental permission. Notification, sporting approval and receipt acknowledgement do not establish contractual acceptance either. Relevant legal arrangements must be assessed for the participants concerned.
-
-The captain's own Discord account is associated automatically. Teammate selection fills a gaming tag/display label and binds the selected Discord User ID; tags remain independently editable. Discord username/nickname search is the normal method. If it cannot find the correct account, manual ID entry is a fallback and eligible hosting-server membership must still be verified. Verification failure prevents that captain-managed submission until resolved appropriately. Historical/inactive registrations and authorised organiser/import/draft workflows retain their applicable policies and may lack IDs.
-
-No teammate login, mandatory privacy acknowledgement or DM permission is required for the captain to register. Gaming tags, approved rosters and results may be public; share the [Player Information Notice](https://docs.devdylnz.com/legal/player-notice/) with teammates.
+Individual login, privacy acknowledgement and Discord notice permission are not prerequisites for captain registration. Gaming tags, approved rosters and results may be public as described below.
 
 ## 4. Agreement evidence, recurring attendance and drafts
 
-Agreement records preserve the authenticated captain and ownership revision, community, tournament, team, exact rules/legal versions, declaration wording/revision, timestamp and roster fingerprint. New evidence supersedes rather than overwrites old evidence.
+The website offers a dismissible review dialog with separate choices to agree to these Terms and acknowledge the Privacy Policy and Player Information Notice. Privacy acknowledgement is not permission for unrelated processing or messages. Public browsing remains available after dismissal. An anonymous choice is remembered in that browser and is not later assigned to a Discord account. An authenticated submission records the account, document versions/hashes, choices and associated audit evidence.
 
-A manual registration in another tournament requires its own declaration. Genuinely automatic carry-over may reuse an unchanged declaration only within its verified recurring scope, including the same immutable series-rules lineage, captain/ownership, roster and legal versions. Changed rules, players, ownership or documents require renewed review where relevant. Registration, roster approval, recurring enrollment and weekly attendance remain separate and do not guarantee a competition place.
+Historical captain/player agreements and receipts remain evidence of what was recorded at that time. The current workflow does not create new captain declarations or treat recurring attendance, a carried roster or a draft pick as renewed legal acceptance. Registration, approval, recurring enrolment and attendance remain separate sporting actions and do not guarantee a place.
 
-Authorised organisers may create/import teams, designate draft captains and use waiting-room discovery and draft picks. These are audited organiser-authorised collection paths, not fabricated captain/player acceptance. Organisers must have an appropriate basis, explain collection, make applicable rules available and assist notification follow-up. Waiting-room discovery uses account and voice-presence information; it is not automatic contractual acceptance. Operator and organiser responsibilities depend on the actual activities and applicable law, not a blanket assumption that each organiser is an independent controller.
+Authorised organisers may create/import teams, designate draft captains and use waiting-room discovery and draft picks. Configured voice workflows can use account/presence information, create team channels and move members. The feature does not record voice audio. Organisers must explain relevant collection and assist notice follow-up; these activities do not fabricate player acceptance. Responsibilities depend on actual activities, not a blanket label applied to every organiser.
 
 ## 5. Privacy notifications
 
 The [Privacy Policy](https://docs.devdylnz.com/legal/privacy/) and Player Information Notice explain collection, recipients, visibility, requests and retention. Captains and organisers must help supply relevant information promptly through appropriate channels. Dev Dyl NZ retains its own applicable notification duties.
 
-Where enabled, private notices and delivery outcomes are recorded. Matching authenticated players can access in-app notices. Optional Discord privacy messages require the recipient's own explicit permission and separately enabled, permitted delivery. A captain cannot grant another person's permission. Initial-release Discord privacy DMs are disabled. Blocks, opt-outs and failures are respected; delivery is not guaranteed. A supply declaration is not independently confirmed receipt.
+Where enabled, private notices and delivery outcomes are recorded. Matching authenticated players can access in-app notices. Optional Discord privacy messages require the recipient’s own enabled preference and must be available for the relevant tournament. Before sending, we check that Discord confirms the private destination belongs to the intended account. Captains cannot enable this preference for teammates. Blocks, opt-outs and failures are respected; delivery is not guaranteed. A supply declaration is not independently confirmed receipt.
 
 Optional player acknowledgement records receipt only. It does not accept a contract, prove reading every document or authorise DMs, and is not a general participation prerequisite.
+
+Support ticket archiving, account access, optional closure DMs and reopening are described in the [Support Ticket Privacy Disclosure](https://docs.devdylnz.com/legal/support-tickets/).
 
 ## 6. Scores, evidence and public results
 
@@ -83,5 +77,3 @@ Leaving a team or ending use does not necessarily erase justified historical res
 Raise sporting disputes with the organiser, platform complaints with legal@devdylnz.com and privacy concerns with privacy@devdylnz.com. You may contact the New Zealand Privacy Commissioner where applicable. Nothing excludes rights or liabilities that cannot lawfully be excluded, including applicable consumer protections.
 
 New Zealand law governs these Terms, subject to mandatory rights and jurisdiction rules elsewhere. Material changes will be dated and communicated as appropriate. New wording does not silently rewrite earlier acceptance.
-
-[Previous version: 22 October 2026](https://docs.devdylnz.com/legal/versions/2026-10-22/terms/).

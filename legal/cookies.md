@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Cookie Notice
-description: "Understand Bracket Control sign-in cookies, browser storage, optional analytics choices, withdrawal and the verified Google Analytics data retention settings."
+description: "Understand Bracket Control sign-in cookies, browser storage, optional analytics choices, withdrawal and optional consent-gated measurement."
 permalink: /legal/cookies/
 ---
 # Cookie Notice
 
-**Effective: 22 October 2026**
+**Effective date 4 December 2026** · Version 2026-12-04
 
-Bracket Control / Dev Dyl NZ (NZBN **9429054041851**) uses browser cookies and session storage for Discord sign-in, account security and tournament navigation.
+Bracket Control is operated by Dev Dyl NZ, a New Zealand sole trader (NZBN 9429054041851). We use browser cookies and session storage for Discord sign-in, account security and tournament navigation.
 
 ## Essential application cookies
 
@@ -23,26 +23,24 @@ These cookies are for **authentication and security**, not advertising. Preventi
 
 ## Other browser storage
 
-The app uses an in-memory CSRF token for signed-in requests, not a separate CSRF cookie. Browser `sessionStorage` can remember a chosen server, tournament or certain older interface preferences; it is not an ordinary cookie.
+The app uses an in-memory CSRF token for signed-in requests. Browser session storage can remember selected server/tournament or interface choices.
+
+The website legal dialog uses `bracket-control.legal.v1` in local storage for an anonymous document-set choice, and session storage for dismissal linked to the current account/anonymous context and document hash. Anonymous browser memory is not proof of identity or a later signed-in account’s acceptance. Clearing site data removes browser memory but does not erase a separately recorded authenticated receipt.
 
 ## Optional analytics
 
-Google Analytics is currently off in production. If enabled after acceptance, the purpose is to understand which public Bracket Control pages people use. You can allow or decline it in **Analytics preferences** on the app home page or under **Privacy Settings**. Your browser stores that choice. You can disable analytics there at any time to stop future collection from that browser.
+Bracket Control uses direct Google Analytics (G-L7N1KSXK79) on the application. It is off until you choose Allow analytics. The app sends page-view events for eligible read-only pages using generalised route labels and a filtered referrer. Account, organiser, registration and other private workspaces are excluded from these events. Browser identifiers may be used and Google may process measurement information outside New Zealand.
 
-If you opt in after activation, Google may use analytics cookies or similar browser identifiers to distinguish visits and process measurement requests outside New Zealand. Bracket Control's page-view data uses general route labels and does not include Discord identifiers, account details, private tournament or team information, sign-in tokens or sensitive URL parameters. We do not use this feature for advertising. Withdrawal stops future collection but does not delete events already sent to Google. Browser controls also let you clear site data and cookies.
-
-See the [Privacy Policy]({{ '/legal/privacy/' | relative_url }}) for information about providers, overseas handling and how to contact us about your rights.
-
-The analytics choice is stored in `localStorage` as `bracket-control.analytics` until you change it or clear site data. The Google configuration reviewed on 29 November 2026 retains event data for **2 months** and user data for **14 months**, with the user retention period reset on new user activity. These settings apply to data associated with cookies or identifiers; they do not set the lifetime of browser cookies or most aggregated reports. Automatic page views, history tracking, interaction measurement, user-provided data detection, Google signals, granular location/device collection and advertising personalisation are disabled. Production collection remains off.
+Open Analytics preferences to allow, decline or stop future optional collection. Your browser remembers the choice in local storage under `bracket-control.analytics`. Turning analytics off does not recall information already transmitted.
 
 ## Discord and hosting providers
 
-Opening the Discord login page means Discord's own cookie and privacy practices apply. Cloudflare and other providers can use security or delivery technologies according to their settings. Their cookie names and lifetimes can vary.
+Opening Discord sign-in invokes Discord’s own cookie and privacy practices. Cloudflare delivery, security and performance services and Google Fonts operate separately from optional Google Analytics. Provider-generated security and performance storage varies with the browser, configuration and security checks.
 
-This inventory reflects the reviewed application source; **a full independent inspection of every live browser and third-party cookie has not been completed**.
+Provider-generated security, delivery and performance technologies can vary with configuration and challenges. Browser controls allow inspection/removal of stored data.
 
 ## Your choices and contact
 
 Your browser can show, block or delete cookies and site storage. Blocking essential storage may prevent login. Use **Sign out** to end your session.
 
-For more information contact **privacy@devdylnz.com** or read the [Privacy Policy]({{ '/legal/privacy/' | relative_url }}) and [Terms of Service]({{ '/legal/terms/' | relative_url }}).
+For more information contact the Privacy Officer — Dev Dyl NZ at **privacy@devdylnz.com** or read the [Privacy Policy](https://docs.devdylnz.com/legal/privacy/) and [Terms of Service](https://docs.devdylnz.com/legal/terms/).
