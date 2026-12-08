@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Match results
-description: "Report game victories with scoresheet evidence in Bracket Control, confirm or dispute opponent match reports, publish results to Discord and apply corrections."
+title: Discord tournament score reporting and match results
+description: "Report esports match wins with scoresheet evidence, confirm or dispute results, update brackets and publish verified match results to Discord channels."
 permalink: /guides/match-results/
 ---
-# Report and confirm match results
+# How to report and confirm Discord tournament match results
 
 [Watch the Captain score reporting tutorial]({{ '/guides/tutorials/captain-score-reporting/' | relative_url }}) or follow the full [Double Elimination BO3 walkthrough]({{ '/guides/tutorials/double-elimination-bo3/' | relative_url }}).
 
