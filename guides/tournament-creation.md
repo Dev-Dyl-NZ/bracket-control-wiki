@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Tournament creation
-description: "Create Standard Team or Captain Draft tournaments in Bracket Control with six formats, group stages, Grand Finals and placement matches for 2 to 16 teams."
+title: How to host a Discord esports tournament
+description: "Create a Discord esports tournament in Bracket Control. Choose six competition formats, team registration or captain drafts, group stages and publishing."
 permalink: /guides/tournament-creation/
 ---
-# Create a tournament
+# How to create a Discord esports tournament
 
 For guided examples, see [Snake Draft tournament]({{ '/guides/tutorials/draft-tournament/' | relative_url }}) or [Double Elimination BO3 and BO1]({{ '/guides/tutorials/double-elimination-bo3/' | relative_url }}).
 
