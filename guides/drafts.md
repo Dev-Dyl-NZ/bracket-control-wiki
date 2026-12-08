@@ -1,10 +1,10 @@
 ---
 layout: default
-title: Draft tournaments
-description: "Run Standard or Snake live captain draft tournaments in Bracket Control with scheduled Discord voice waiting rooms, automatic team channels and reserve pools."
+title: How to run a Discord captain draft tournament
+description: "Learn how to run a Discord captain draft tournament with standard or snake picks, scheduled voice waiting rooms, automatic roster approval and team rooms."
 permalink: /guides/drafts/
 ---
-# Draft tournaments
+# How to run a Discord captain draft tournament
 
 [Watch the Snake Draft tournament tutorial]({{ '/guides/tutorials/draft-tournament/' | relative_url }}) to follow tournament creation, captain selection, live picks and completed rosters.
 
