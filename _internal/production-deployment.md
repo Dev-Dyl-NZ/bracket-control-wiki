@@ -1,5 +1,7 @@
 # Bracket Control production deployments
 
+## Railway production
+
 The merge-triggered workflow for schema-current releases was introduced in [application PR #163](https://github.com/Dev-Dyl-NZ/Bracket-App/pull/163).
 
 The owner squash-merges the approved PR after its exact head passes the required checks. The merge starts **Deploy Production**. Review its GitHub Actions summary for the deployed revision, migration count, backup verification and health result.
@@ -11,3 +13,11 @@ The owner activated compatible additive Class A automation after an isolated Rai
 Potentially disruptive Class B migrations require explicit approval and scheduled manual maintenance. Destructive Class C migrations require separate authorisation, verified recovery evidence and a migration-specific manual procedure.
 
 Maintainers can find the activation and reconciliation steps in the [application runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/OPERATOR-RELEASE.md), the pre-merge signature format in [signed migration approval](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/MIGRATION-APPROVAL.md) and the emergency procedure in [controlled production migrations](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/MIGRATOR-SERVICE.md).
+
+## dylys-server release process after approved cutover
+
+An owner squash merge with successful CI becomes eligible for the host's systemd release timer. The executor verifies the protected GitHub history, exact image digests, complete Pages artifact, database ledger and recovery evidence. It coordinates the one-shot PostgreSQL migration when the exact batch has a valid approval and keeps the release journal for reconciliation when any database outcome is uncertain.
+
+Production verification confirms the matching Pages and API revisions, authorised read/write access, Discord and recovery health. The **Deploy Production** workflow reports the host outcome. Application rollback uses the last verified image and Pages pair when the database remains compatible. Restore or reverse migration requires reconciling production writes.
+
+The [self-hosted migration runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/SELF-HOSTED-MIGRATION.md) defines destination setup, encrypted backup and restore verification, cutover, and rollback. Keep Railway recoverable until decommissioning receives separate approval.

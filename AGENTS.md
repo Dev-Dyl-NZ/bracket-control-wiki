@@ -1,3 +1,7 @@
+# Bracket Control production documentation
+
+The approved PostgreSQL 18 production exception applies only to Bracket Control on dylys-server. Preserve Railway operating instructions until the owner approves cutover and the production deployment is verified. Keep release controls and recovery procedures in the excluded internal directory.
+
 # SEO & Public Discoverability Rules (AGENTS.md)
 
 1. **Page Metadata & Indexing (`docs.devdylnz.com`)**:
