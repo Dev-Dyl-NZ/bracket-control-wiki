@@ -16,7 +16,7 @@ Maintainers can find the activation and reconciliation steps in the [application
 
 ## dylys-server release process after approved cutover
 
-An owner squash merge with successful CI becomes eligible for the host's systemd release timer. The executor verifies the protected GitHub history, exact image digests, complete Pages artifact, database ledger and recovery evidence. It coordinates the one-shot PostgreSQL migration when the exact batch has a valid approval and keeps the release journal for reconciliation when any database outcome is uncertain.
+An owner squash merge with successful CI becomes eligible for the host's systemd release timer. For routine Class A migrations, the independent reviewer runs the signing helper before the merge. It submits the signed batch and immutable source details as a GitHub approval. The executor retrieves that approval automatically after the merge and verifies the exact Git tree, database target, ledger, image digests, Pages artifact and recovery evidence before running the one-shot job. The release journal remains available for reconciliation when any database outcome is uncertain. Class B and C retain separate approval.
 
 Production verification confirms the matching Pages and API revisions, authorised read/write access, Discord and recovery health. The **Deploy Production** workflow reports the host outcome. Application rollback uses the last verified image and Pages pair when the database remains compatible. Restore or reverse migration requires reconciling production writes.
 
