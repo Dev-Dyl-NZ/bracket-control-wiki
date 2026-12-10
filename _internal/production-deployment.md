@@ -20,4 +20,6 @@ An owner squash merge with successful CI becomes eligible for the host's systemd
 
 Production verification confirms the matching Pages and API revisions, authorised read/write access, Discord and recovery health. The **Deploy Production** workflow reports the host outcome. Application rollback uses the last verified image and Pages pair when the database remains compatible. Restore or reverse migration requires reconciling production writes.
 
+The Operations Dashboard serves its SPA and API from a single admitted image at `ops.devdylnz.com` behind Cloudflare Access and the existing tunnel. Its owner squash merge and exact CI produce the image that the same executor verifies and deploys. Routine dashboard deployments leave the Bracket App and PostgreSQL schema alone. Keep the previous Pages deployment and Railway service available for first-cutover rollback.
+
 The [self-hosted migration runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/SELF-HOSTED-MIGRATION.md) defines destination setup, encrypted backup and restore verification, cutover, and rollback. Keep Railway recoverable until decommissioning receives separate approval.
