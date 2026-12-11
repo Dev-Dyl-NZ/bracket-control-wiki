@@ -16,7 +16,7 @@ Maintainers can find the activation and reconciliation steps in the [application
 
 ## dylys-server release process after approved cutover
 
-An owner squash merge with successful CI becomes eligible for the host's systemd release timer. For routine Class A migrations, the independent reviewer runs the signing helper before the merge. It submits the signed batch and immutable source details as a GitHub approval. The executor retrieves that approval automatically after the merge and verifies the exact Git tree, database target, ledger, image digests, Pages artifact and recovery evidence before running the one-shot job. The release journal remains available for reconciliation when any database outcome is uncertain. Class B and C retain separate approval.
+The owner's squash merge with successful CI authorizes the systemd deployment. The executor verifies the exact Git tree, database target, ledger, image digests and Pages artifact. For a routine additive migration it restores and checks a fresh encrypted backup in a disposable database, then runs the one-shot migration with application writers stopped. The release journal remains available if the database outcome is uncertain. Schedule riskier changes in one owner-approved maintenance window. Store recovery secrets in Zoho Vault.
 
 Production verification confirms the matching Pages and API revisions, authorised read/write access, Discord and recovery health. The **Deploy Production** workflow reports the host outcome. Application rollback uses the last verified image and Pages pair when the database remains compatible. Restore or reverse migration requires reconciling production writes.
 
