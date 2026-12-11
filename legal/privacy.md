@@ -58,7 +58,7 @@ Team names, gaming tags, approved rosters, brackets, scores, standings, results 
 
 ## Providers and overseas handling
 
-Discord supplies accounts, community integration, support channels, DMs and attachment delivery. Cloudflare supports web delivery/security and certain storage; performance-measurement requests were observed on the app. Railway and GitHub Pages are identified in the existing service documentation for application/database infrastructure and documentation respectively. Google Fonts requests were also observed on the app. Optional Google Analytics is a separate feature described in the Cookie Notice. Relevant email, security and recovery services can also handle information.
+Discord supplies accounts, community integration, support channels, DMs and attachment delivery. Cloudflare supports web delivery, security and certain storage. Performance-measurement requests were observed on the app. Dev Dyl NZ operates the production application and database on its own infrastructure. GitHub Pages hosts documentation. Google Fonts requests were also observed on the app. Optional Google Analytics is a separate feature described in the Cookie Notice. Relevant email, security and recovery services can also handle information.
 
 Our hosting, Discord, documentation, security, email and optional measurement providers may process information outside New Zealand. We use providers for the purposes above and disclose information where authorised or required. Email privacy@devdylnz.com to ask about an individual provider or handling concern.
 
