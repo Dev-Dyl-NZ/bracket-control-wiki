@@ -1,14 +1,15 @@
 ---
 layout: default
-title: Discord Tournament Management, Drafts & User Guides
+title: Discord Tournament Setup, Drafts & Match Reporting
 description: "Official Bracket Control guides for Discord communities: set up servers, register teams, run live captain drafts, manage brackets and confirm match results."
 permalink: /
+last_modified_at: 2026-12-14
 ---
-# Welcome to Bracket Control
+# Bracket Control guides for Discord tournaments
 
 Bracket Control displays a simple [website legal acknowledgement]({{ "/guides/legal-acknowledgement/" | relative_url }}). Global Player Registration and Individual Player Acceptance are no longer required. All Discord setup channels are optional. Tournament organisers communicate and enforce their own rules.
 
-Bracket Control helps Discord communities register players and teams, run live drafts, manage brackets and confirm match results.
+[Bracket Control](https://devdylnz.com/bracket-control) helps Discord communities register players and teams, run live captain drafts, manage brackets and confirm match results.
 
 **Guides reviewed for the production app on 2 November 2026.** Choose a guide for the task you want to complete.
 
@@ -21,11 +22,11 @@ Bracket Control helps Discord communities register players and teams, run live d
 ## Set up and run tournaments
 
 - [Discord Server Setup]({{ '/guides/server-setup/' | relative_url }})
-- [Tournament creation]({{ '/guides/tournament-creation/' | relative_url }})
+- [Create a Discord esports tournament]({{ '/guides/tournament-creation/' | relative_url }})
 - [Organiser guide]({{ '/guides/organisers/' | relative_url }})
 - [Approving team registrations]({{ '/guides/team-approvals/' | relative_url }})
 - [Divisions]({{ '/guides/divisions/' | relative_url }})
-- [Draft tournaments]({{ '/guides/drafts/' | relative_url }})
+- [Run a standard or snake captain draft]({{ '/guides/drafts/' | relative_url }})
 
 
 ## Play and follow results
@@ -34,7 +35,7 @@ Bracket Control helps Discord communities register players and teams, run live d
 
 - [Team registration]({{ '/guides/team-registration/' | relative_url }})
 - [Captain guide]({{ '/guides/captains/' | relative_url }})
-- [Match results]({{ '/guides/match-results/' | relative_url }})
+- [Report and confirm Discord tournament results]({{ '/guides/match-results/' | relative_url }})
 - [Troubleshooting]({{ '/troubleshooting/' | relative_url }})
 
 

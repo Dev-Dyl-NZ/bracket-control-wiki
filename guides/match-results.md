@@ -3,6 +3,7 @@ layout: default
 title: Discord tournament score reporting and match results
 description: "Report esports match wins with scoresheet evidence, confirm or dispute results, update brackets and publish verified match results to Discord channels."
 permalink: /guides/match-results/
+last_modified_at: 2026-12-14
 ---
 # How to report and confirm Discord tournament match results
 
@@ -10,7 +11,7 @@ permalink: /guides/match-results/
 
 Bracket Control displays a simple [website legal acknowledgement]({{ "/guides/legal-acknowledgement/" | relative_url }}). Global Player Registration and Individual Player Acceptance are no longer required. All Discord setup channels are optional. Tournament organisers communicate and enforce their own rules.
 
-For current tournaments, captains report each game they win. The opposing captain reviews the evidence before the game counts towards the match.
+The winning captain reports each game with a scoresheet. The opposing captain confirms or disputes it before it counts towards the match. In a best-of-three, report each game you win as it finishes. Organisers can set match rules when they [create the tournament]({{ '/guides/tournament-creation/' | relative_url }}) and review disputed evidence in Manage Tournament.
 
 ## 1. Report a game victory
 
