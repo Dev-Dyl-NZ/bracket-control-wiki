@@ -20,4 +20,6 @@ The [production runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/doc
 
 The approved Ops host bridge gives the dashboard read access to filtered logs and actual service and timer state. Logs can be refreshed, searched and exported with New Zealand timestamps. Deployment requests use the existing host release controller and its admission checks.
 
-Environment change controls require the owner role. Only explicitly reviewed application settings are editable. A change uses the same lock as deployment, saves an encrypted recovery copy, recreates the application container, and verifies database, worker and Discord health. The authoritative configuration stays on the host through normal releases. For host setup, permissions, recovery and verification, use the [Ops host bridge runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/OPS-HOST-BRIDGE.md).
+The owner can add application variables, edit or replace values, and remove optional settings in the persistent App and Ops files. Worker and Discord share the App container. Changes are grouped per service, and the owner confirms the affected restarts before applying. Sensitive values use replacement fields. An encrypted history lets the owner restore the latest matching generation. Protected host and recovery settings show the reason for their protection.
+
+See the [environment operations runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/OPS-ENVIRONMENT.md) for credential dependencies, restrictions, and rollback.
