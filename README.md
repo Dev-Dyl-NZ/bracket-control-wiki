@@ -2,6 +2,8 @@
 
 The existing GitHub Pages/Jekyll site publishes `main` from the repository root at **https://docs.devdylnz.com/**. Keep `CNAME` and the existing address unchanged.
 
+For the product overview, see [Bracket Control, the Discord tournament bot and esports management platform](https://devdylnz.com/bracket-control).
+
 User guides use plain language and production button names. `_data/navigation.yml` controls their reading order, sidebar, top navigation and Previous/Next links. Every guide has a matching permalink. PDF references remain explicit links outside the reading chain; preserve original PDF paths and files.
 
 Production evidence and review limitations are recorded in [_internal/production-review.md](_internal/production-review.md). `_internal` is excluded from publication. Legal policies and their archived versions are preserved separately from user-guide instructions; this documentation update does not revise legal agreements or the application's configured document versions.

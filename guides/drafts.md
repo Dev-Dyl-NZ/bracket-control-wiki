@@ -3,6 +3,7 @@ layout: default
 title: How to run a Discord captain draft tournament
 description: "Learn how to run a Discord captain draft tournament with standard or snake picks, scheduled voice waiting rooms, automatic roster approval and team rooms."
 permalink: /guides/drafts/
+last_modified_at: 2026-12-14
 ---
 # How to run a Discord captain draft tournament
 
@@ -10,7 +11,7 @@ permalink: /guides/drafts/
 
 Bracket Control displays a simple [website legal acknowledgement]({{ "/guides/legal-acknowledgement/" | relative_url }}). Global Player Registration and Individual Player Acceptance are no longer required. All Discord setup channels are optional. Tournament organisers communicate and enforce their own rules.
 
-A draft starts with individual players. Selected captains choose players on the website to form teams, then the organiser generates the bracket.
+A draft starts with individual players. **Standard** keeps the same captain order each round. **Snake** reverses the order each round, so captains pick A–B–C, then C–B–A in a three-team draft. Set the draft type when you [create the tournament]({{ '/guides/tournament-creation/' | relative_url }}). After captains form their teams, the organiser generates the bracket.
 
 
 ## 1. Prepare the tournament
@@ -20,7 +21,7 @@ Create a Draft tournament, choose Standard or Snake draft and set the schedule. 
 1. Create a tournament and choose **Draft** under **Tournament type**.
 2. Set **Draft Call Opens**, **Draft Call Locks** and **Tournament Start Time**. Opening must be before locking, and locking must be at or before the tournament starts.
 3. If using Discord voice, use your existing configured **Draft Voice Waiting Room**. Players join between the opening and locking times; there is no need to create another channel.
-3. Open **Manage Tournament → Live Draft** and check the player pool. Unpicked players gathered from voice are removed from the pool if they leave the waiting room.
+4. Open **Manage Tournament → Live Draft** and check the player pool. Unpicked players gathered from voice are removed from the pool if they leave the waiting room.
 
 
 ### Automatic call access

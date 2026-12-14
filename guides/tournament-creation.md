@@ -3,8 +3,11 @@ layout: default
 title: How to host a Discord esports tournament
 description: "Create a Discord esports tournament in Bracket Control. Choose six competition formats, team registration or captain drafts, group stages and publishing."
 permalink: /guides/tournament-creation/
+last_modified_at: 2026-12-14
 ---
 # How to create a Discord esports tournament
+
+Choose **Standard Team** if captains already have rosters. Choose **Draft** if captains will pick from a shared pool. After scheduling, configure Discord publishing and decide which views spectators can open. Follow the [captain draft guide]({{ '/guides/drafts/' | relative_url }}) for live picks or the [match reporting guide]({{ '/guides/match-results/' | relative_url }}) to prepare captains for tournament day.
 
 For guided examples, see [Snake Draft tournament]({{ '/guides/tutorials/draft-tournament/' | relative_url }}) or [Double Elimination BO3 and BO1]({{ '/guides/tutorials/double-elimination-bo3/' | relative_url }}).
 

@@ -6,7 +6,7 @@ Please report security vulnerabilities privately through [GitHub private vulnera
 
 Relevant reports include exposed credentials or private data in published documentation, unsafe executable content, cross-site scripting, or a documentation change that could cause users to weaken the security of Bracket Control.
 
-For vulnerabilities in the Bracket Control application itself, use the private reporting instructions in the [Bracket-App security policy](https://github.com/Dev-Dyl-NZ/Bracket-App/security/policy). Ordinary documentation errors without security impact can use the repository issue tracker.
+For vulnerabilities in the Bracket Control application itself, report privately to [security@devdylnz.com](mailto:security@devdylnz.com). Ordinary documentation errors without security impact can use the repository issue tracker.
 
 Use only systems and accounts you own or are explicitly authorized to test. Do not disrupt services, perform high-volume scanning, access other users' data, or test the production application without written authorization. Stop and report immediately if you encounter secrets or personal data.
 

@@ -25,6 +25,15 @@ defaults:
       path: ""
     values:
       image: /assets/images/branding/bracket-control-social.png
+  # Keep reference downloads and repository policy out of the search sitemap.
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: "SECURITY.md"
+    values:
+      sitemap: false
   - scope:
       path: "legal/versions"
     values:
