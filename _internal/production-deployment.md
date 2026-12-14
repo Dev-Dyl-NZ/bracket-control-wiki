@@ -13,3 +13,9 @@ Verify the protected host release receipt, the App Pages and API revision, the p
 Use the previous compatible image and App Pages pair for an application-only rollback. When data recovery is required, fence writers, recover the encryption material from Zoho Vault, and verify both the encrypted database archive and Restic snapshot in isolation. Use the encrypted off-site role and ownership baseline to reconstruct restricted access. Reconcile changes since the restore point before the owner authorizes production promotion.
 
 The [production runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/SELF-HOSTED-MIGRATION.md) contains exact recovery checks and maintenance steps. Keep production credentials and detailed recovery evidence out of the published Wiki.
+
+## Operations Dashboard
+
+The approved Ops host bridge gives the dashboard read access to filtered logs and actual service and timer state. Logs can be refreshed, searched and exported with New Zealand timestamps. Deployment requests use the existing host release controller and its admission checks.
+
+Environment change controls require the owner role. Only explicitly reviewed application settings are editable. A change uses the same lock as deployment, saves an encrypted recovery copy, recreates the application container, and verifies database, worker and Discord health. The authoritative configuration stays on the host through normal releases. For host setup, permissions, recovery and verification, use the [Ops host bridge runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/OPS-HOST-BRIDGE.md).
