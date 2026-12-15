@@ -11,6 +11,7 @@ Open **Performance & Diagnostics** in the Operations Dashboard. All durations us
 | Application processing | Elapsed application time for the operational health handler. API percentiles and server error rate use completed API responses excluding health and monitoring routes. |
 | Database | Time to acquire a pool connection, time spent running the health queries, pool usage and waits, and the count of queries taking at least 250 ms. |
 | Discord | Gateway heartbeat and reconnect attempts, and bot REST response timings and HTTP 429 counts. |
+| Connector | Local connector process state and active HA connection count. The count covers the connector and can remain healthy while an origin is unavailable. |
 | Network | DNS, TCP and TLS time where a new connection exposes those phases. TTFB measures through response headers. Total HTTP time includes body consumption. |
 
 **Unavailable** means the measurement is absent or unsupported. A zero can be meaningful, including zero 5xx responses in a sampled window. Reused connections do not have another DNS, TCP or TLS setup. A failed request may have a time to failure and no completed total. Legacy public probe timings preserve their original definitions, including older time-to-failure values.
