@@ -15,7 +15,7 @@ Connect your server, then configure only the features your community uses. **Eve
 1. Sign in with Discord and open **Your Discord servers**.
 2. Connect the server you manage and invite the bot if needed. Server owner or administrator access is required.
 3. Open **Complete server setup**, or **Server settings → Open Server Setup**.
-4. Choose **Automatic Setup** to create selected resources after review, or **Manual Setup** to select resources you have already created in Discord.
+4. Choose **Automatic Setup** to use and customise the recommended layout, or **Manual Setup** to select resources you have already created in Discord.
 
 Manual Setup keeps existing channel names and permissions. Existing channels default to **Keep Current Location**; only separately approved moves change their location. Use **Refresh Discord inventory** after making changes in Discord.
 
@@ -49,15 +49,15 @@ Keep Staff Approvals private. If you enable support tickets, select its panel ch
 
 ### Understand the category preview
 
-Each category has a short explanation and a list of channels assigned to it. The preview uses your selected Discord names and updates immediately when you change a selection, edit a proposed name or enable or disable Support Tickets. The same grouping appears on **Review & Confirm**.
+The preview groups channels by their proposed Discord location and shows each channel's purpose and action. The preview uses your selected Discord names and updates immediately when you change a selection, edit a proposed name or enable or disable Support Tickets. The same grouping appears on **Review & Confirm**.
 
-| Category | Used for |
+| Recommended category | Default channels |
 | --- | --- |
-| Bracket Control | Team registration, announcements, approved team lists, brackets, standings and results. |
-| Community Support | The public support ticket panel where members ask for help. |
-| Staff Management | Private team approvals and staff notifications. |
-| Support Tickets | Individual private ticket channels, separate from the public panel. |
-| Tournament Voice | The draft waiting room and temporary captain and team voice rooms. |
+| 🏆 BRACKET CONTROL | `team-registration`, `tournament-announcements`, `registered-teams`, `bracket-updates`, `standings`, `match-results` |
+| 📋 COMMUNITY SUPPORT | `tournament-support`, when Support Tickets are enabled |
+| 🔒 STAFF MANAGEMENT | `pending-approvals` |
+| 🎫 SUPPORT TICKETS | Private channels created when members open tickets |
+| 🔊 TOURNAMENT VOICE | Draft Waiting Room, with temporary captain and team rooms created as needed |
 
 Check the action beside each resource:
 
@@ -69,9 +69,17 @@ Check the action beside each resource:
 
 Automatic Setup offers creation and reuse. Manual Setup only selects existing resources; enabling tickets or draft voice still allows their existing workflows to create channels later when needed. Review the grouped actions before approving the existing confirmation checkbox.
 
+### Customise the proposed layout
+
+In Automatic Setup, select **Use Recommended Layout** to fill in the recommended channel and category choices in one action. Support Tickets remain opt-in. Select **Not Required** for individual features you do not use.
+
+For any resource set to **Create**, edit its **Proposed name** or use **Restore default name**. Select **Add custom category** to add another category, then enter its name and choose public or private staff access. Public access lets members read text channels and connect to voice. Private staff access is restricted to authorised tournament staff. The separate support ticket category uses the configured support role. Each custom category becomes available in the placement menus. Use **Remove custom category** after reassigning any channels that use it.
+
+Select **Reset to Default Layout** and confirm to restore the proposed names and recommended placements. The reset clears unused category proposals and preserves optional feature choices and existing channel assignments.
+
 ### Fit your existing server structure
 
-Every configured channel has a **Category for ...** dropdown. It lists the server's existing categories, optional recommended Bracket Control categories in Automatic Setup, **No Category**, and **Keep Current Location** for existing channels. The current location is shown beneath each existing channel's selection.
+Every configured channel has a **Category for ...** dropdown. It lists the server's existing categories, recommended and custom category proposals in Automatic Setup, **No Category**, and **Keep Current Location** for existing channels. The current location is shown beneath each existing channel's selection.
 
 For a migrating community, select your existing channels and leave **Keep Current Location** selected. No reorganisation or permission changes are needed. For new channels, choose a compatible existing category or an optional recommended category. Unused proposed categories will not be created. Manual Setup uses only existing channels and categories.
 
@@ -87,9 +95,8 @@ After setup, open **Server Management → Support Tickets → Support Ticket Set
 
 | Setting | What it does |
 | --- | --- |
-| **Send closure DM** | DMs the ticket creator a closure confirmation with the server, ticket number and closure time. |
-| **Attach ticket transcript** | Includes a downloadable `.txt` conversation transcript in that DM; requires closure DMs to be enabled. |
-| **Allow members to reopen via DM** | Includes a **Reopen Ticket** button for the original creator; requires closure DMs to be enabled. |
+| **Send closure DM** | Sends a private sign-in link when the ticket creator has enabled support notifications. |
+| **Allow ticket creators to reopen** | Lets the original creator reopen from My Support Tickets or an existing Discord reopen control. |
 | **Automatically delete closed ticket channels** | Removes the Discord channel immediately after a complete, encrypted transcript is successfully archived and verified, provided no preservation hold blocks deletion. |
 
 These settings apply per server. Turning off automatic channel deletion keeps closed ticket channels until an administrator explicitly manages them; it does not switch to delayed automatic deletion. If archiving or integrity verification fails, the bot preserves the channel for review. Failed Discord DM delivery does not prevent a completed ticket closure or an otherwise safe channel cleanup.
@@ -104,7 +111,9 @@ Support staff can manage tickets without inheriting tournament-administration pe
 4. Check the confirmation, then select **Apply Configuration**.
 5. Select **Go to Dashboard** when setup completes.
 
-If setup was interrupted before simplification, review a new plan. Existing roles, channels and messages are not automatically deleted. For a current interrupted plan, confirm **Resume setup** after any displayed Discord wait.
+Use **Save draft** or **Continue** to save your selections, then **Continue saved setup** when you reopen the wizard. You can refresh Discord inventory while editing. After completion, the wizard uses saved resource IDs and displays their current Discord names, so renaming a configured channel in Discord keeps its assignment.
+
+For an interrupted apply, reopen the wizard and confirm **Resume setup** after any displayed Discord wait. Bracket Control uses its saved Discord receipts to verify resources from the interrupted attempt. If it cannot prove the result, it pauses the operation to avoid a duplicate. For an older plan that predates the current wizard, review a new plan and select the existing resources you want to reuse.
 
 The bot needs permissions only for features you use: text publishing needs channel access, sending messages, embeds, attachments and message history. Creating channels needs Manage Channels and View Audit Log. Draft voice also needs Connect and Move Members. Support ticket privacy checks remain in place.
 
