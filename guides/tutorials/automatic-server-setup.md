@@ -19,7 +19,7 @@ For a full reference on optional channels, permissions and reconnecting a bot, s
 
 Use Automatic Setup to configure the optional Discord channels and messages your tournament community needs. The wizard runs on a Discord server you already manage..
 
-**Before you start.** Sign in to Bracket Control with Discord. You need Administrator or Manage Server access, a connected Bracket Control bot with access to the resources you plan to use, and the setup wizard enabled. Creating channels requires the bot's **Manage Channels** and **View Audit Log** permissions. If the server is unconnected, open **Your Discord servers**, select **Connect server**, and use **Invite bot**. If the bot is already installed, use **Connect installed bot**.
+**Before you start.** Sign in to Bracket Control with Discord. You need Administrator or Manage Server access, a connected Bracket Control bot with access to the resources you plan to use, and the setup wizard enabled. Creating channels requires the bot's **Manage Channels** and **View Audit Log** permissions. If the server is marked **Not connected**, open **Your Discord servers** and select **Connect server**. In the **Connect Discord Server** dialog, use **Invite Bot** or **Connect Installed Bot** if the bot is already there. After the dialog closes on success, use **Complete server setup** on the updated card.
 
 ## 1. Open the wizard
 

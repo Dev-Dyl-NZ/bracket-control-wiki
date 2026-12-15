@@ -13,13 +13,17 @@ Connect your server, then configure only the features your community uses. **Eve
 ## Connect and choose a method
 
 1. Sign in with Discord and open **Your Discord servers**.
-2. Connect the server you manage and invite the bot if needed. Server owner or administrator access is required.
-3. Open **Complete server setup**, or **Server settings → Open Server Setup**.
-4. Choose **Automatic Setup** to use and customise the recommended layout, or **Manual Setup** to select resources you have already created in Discord.
+2. On a server marked **Not connected**, select **Connect server**. You need Manage Server or Administrator permission in Discord. The **Connect Discord Server** dialog shows the selected server's icon and name.
+3. Select **Invite Bot** if the bot still needs to join. Approve the invitation in Discord and return to Bracket Control. If the bot is already in the server, select **Connect Installed Bot** to verify its access.
+4. Verification progress and errors appear in the dialog. You can close it with the close button, Escape or a click outside it. If you cancel the invitation in Discord, the dialog shows the cancellation when you return and lets you try again.
+5. After successful verification, the dialog closes and the server card updates. Open **Complete server setup**, or **Server settings → Open Server Setup**.
+6. Choose **Automatic Setup** to use and customise the recommended layout, or **Manual Setup** to select resources you have already created in Discord.
 
 Manual Setup keeps existing channel names and permissions. Existing channels default to **Keep Current Location**; only separately approved moves change their location. Use **Refresh Discord inventory** after making changes in Discord.
 
 ## Reconnect a disconnected server
+
+The **Disconnected servers** section lists previously connected servers that Bracket Control can no longer access. Servers awaiting their first connection are marked **Not connected** on their cards.
 
 Removing the Bracket Control bot in Discord disconnects the server automatically. It leaves the active server selector, and Discord-dependent registration, notifications, channel updates and draft automation pause. Tournament records, completed brackets, teams and match results are kept. Existing history links still follow the tournament's access settings.
 
