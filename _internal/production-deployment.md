@@ -23,3 +23,5 @@ The approved Ops host bridge gives the dashboard read access to filtered logs an
 The owner can add application variables, edit or replace values, and remove optional settings in the persistent App and Ops files. Worker and Discord share the App container. Changes are grouped per service, and the owner confirms the affected restarts before applying. Sensitive values use replacement fields. An encrypted history lets the owner restore the latest matching generation. Protected host and recovery settings show the reason for their protection.
 
 See the [environment operations runbook](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/OPS-ENVIRONMENT.md) for credential dependencies, restrictions, and rollback.
+
+See the [performance monitoring guide](performance-monitoring.md) for metric definitions and incident triage.
