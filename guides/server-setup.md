@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Discord Server Setup
-description: "Connect your Discord server to Bracket Control and use Automatic or Manual Setup to configure optional channels for teams, brackets, drafts and match results."
+description: "Connect your Discord server and use Automatic or Manual Setup to configure optional channels, divisions, Discord roles, promotion notices and support tickets."
 permalink: /guides/server-setup/
 ---
 # Discord Server Setup
@@ -92,6 +92,31 @@ Changing a category moves the channel between the proposed layout groups immedia
 Moves are blocked if the destination has a different visibility audience, if permissions cannot be verified, or if the bot or approving administrator cannot view and manage the channel and destination. Choose Keep Current Location or correct permissions directly in Discord; setup never synchronises existing channel permissions for you. Draft waiting rooms cannot move while a draft is live, and existing temporary voice rooms are never relocated by setup.
 
 The public support panel has its own channel location. The separate **Support Tickets** category still controls where private ticket channels are created when members request help. Staff Approvals remains private to authorised tournament staff; choosing a support role does not grant tournament administration access.
+
+## Configure divisions
+
+After **Support Ticket Configuration**, continue to **Divisions**. Choose **Configure divisions**, **Leave divisions off for this setup**, or **Skip and configure later**. You can run setup without divisions. Leaving this step off or skipping it preserves any divisions already configured.
+
+1. Select **Add Division**, enter its name and order it with **Move up** and **Move down**. The highest division goes first.
+2. Choose whether to **Post promotion updates to the results channel**.
+3. Optionally select a **Discord role** and open **Discord channel overrides**. Leave any destination on **Use server default** to inherit the corresponding server channel.
+4. Select **Review Configuration** to check the division ranks, role actions, promotion notices and channel locations. Confirm the reviewed plan to save it. Each existing channel move needs its own approval.
+
+### Automatic Setup
+
+Select **Use recommended Division resources** to propose a role and standings and results channels, or choose resources individually. The recommendations can reuse compatible resources already in Discord. You can customise proposed role and channel names, select an existing category, or use a recommended or custom category from the previous **Discord Channels** step. A proposed category is created only when the approved layout uses it. To restore proposed names and locations, go back to **Discord Channels** and use **Reset to Default Layout**.
+
+### Manual Setup
+
+Create resources in Discord and select them by name and ID in the wizard. Channels default to **Keep Current Location**. To move a channel, choose an existing category and approve its move during review. Use **Refresh Discord inventory** after editing resources or permissions in Discord. The wizard keeps your selections and flags unavailable resources so you can replace them or choose the server default.
+
+### Existing divisions and Discord permissions
+
+Reopen **Open Server Setup** to review current divisions or add new ones. Editing a name, rank or Discord association keeps the same division and preserves team assignments, linked tournaments and transfer history. After setup, use **Server Management → Divisions** to edit rules, channels, roles and team assignments. See [Divisions]({{ '/guides/divisions/' | relative_url }}) for winner promotion and tournament eligibility.
+
+The bot needs **Manage Roles** and a role above any associated role. The approving administrator also needs permission to manage that role. Creating a role requires the bot to have **View Audit Log** as well, so setup can recover if Discord creates the role but its response is lost. New division roles start with zero permissions. Role associations are references for organisers. Tournament eligibility uses Bracket Control team membership.
+
+For channel creation, the bot needs **Manage Channels** and **View Audit Log**. Channel moves require **View Channel** and **Manage Channels** for both the bot and the approving administrator. The original channel and destination must have compatible visibility. Text overrides need the relevant posting permissions, including **Send Messages**, **Embed Links**, **Read Message History** and **Attach Files**. Staff Approvals must be private. Draft voice destinations need **Connect** and **Move Members**.
 
 ### Support ticket closure settings
 
