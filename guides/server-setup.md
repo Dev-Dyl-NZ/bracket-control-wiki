@@ -95,9 +95,8 @@ After setup, open **Server Management → Support Tickets → Support Ticket Set
 
 | Setting | What it does |
 | --- | --- |
-| **Send closure DM** | DMs the ticket creator a closure confirmation with the server, ticket number and closure time. |
-| **Attach ticket transcript** | Includes a downloadable `.txt` conversation transcript in that DM; requires closure DMs to be enabled. |
-| **Allow members to reopen via DM** | Includes a **Reopen Ticket** button for the original creator; requires closure DMs to be enabled. |
+| **Send closure DM** | Sends a private sign-in link when the ticket creator has enabled support notifications. |
+| **Allow ticket creators to reopen** | Lets the original creator reopen from My Support Tickets or an existing Discord reopen control. |
 | **Automatically delete closed ticket channels** | Removes the Discord channel immediately after a complete, encrypted transcript is successfully archived and verified, provided no preservation hold blocks deletion. |
 
 These settings apply per server. Turning off automatic channel deletion keeps closed ticket channels until an administrator explicitly manages them; it does not switch to delayed automatic deletion. If archiving or integrity verification fails, the bot preserves the channel for review. Failed Discord DM delivery does not prevent a completed ticket closure or an otherwise safe channel cleanup.
