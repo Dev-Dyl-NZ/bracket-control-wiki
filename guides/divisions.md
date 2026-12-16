@@ -10,6 +10,10 @@ Bracket Control displays a simple [website legal acknowledgement]({{ "/guides/le
 
 Divisions group ready-made teams by competitive level, such as **Division 1** and **Division 2**. Use them only if your community needs skill groups. Each tournament supports up to 16 teams. Draft tournaments remain independent of divisions.
 
+## Set up divisions in the Discord wizard
+
+During [Discord Server Setup]({{ '/guides/server-setup/#configure-divisions' | relative_url }}), configure divisions just before **Review & Confirm**. Automatic Setup can propose or reuse Discord roles and channels. Manual Setup uses resources already in Discord. You can finish server setup and manage divisions later.
+
 ## 1. Create a division
 
 1. Sign in as an organiser and choose your server.
@@ -25,13 +29,13 @@ Divisions group ready-made teams by competitive level, such as **Division 1** an
 2. Use **Move up ↑** or **Move down ↓** to put the highest division first.
 3. Edit **Division name** if needed.
 4. Choose whether to **Post promotion updates to the results channel**.
-5. Select **Save rules**.
+5. Optionally update the **Discord role association**, then select **Save rules**. An associated role is a reference for organisers. Manage Discord role membership in Discord.
 
 ## 3. Understand promotion
 
 When a tournament linked to a division is fully complete, its eligible winning team's ongoing division membership moves up one division if a higher division exists. The winner must still belong to the division it won from. The highest division has nowhere higher to move.
 
-Optional placement matches must finish before the tournament completes. Drafts do not trigger division promotion.
+Optional placement matches must finish before the tournament completes. Drafts do not trigger division promotion. Standard tournaments linked to a division use the team’s Bracket Control division membership for registration eligibility. Administrators can move teams between divisions using **Team memberships**.
 
 ## 4. Assign or move a team
 
