@@ -28,3 +28,13 @@ Open **Performance & Diagnostics** in the Operations Dashboard. All durations us
 The page shows threshold crossings immediately. The maintenance agent looks for the same classification in at least three of the last four five-minute probe intervals and checks the latest observation. Network latency classification uses an absolute threshold, a recent healthy baseline when enough samples exist, and corroborating path or connection timings. Existing availability and security checks are evaluated independently.
 
 Use the existing owner-controlled release path. Follow the [production deployment guide](production-deployment.md) and review the [application performance evidence and verification](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/PERFORMANCE.md) after the coordinated release.
+
+## Read deployment progress
+
+The Deployments page shows App and Ops progress separately. Check the candidate revision, phase and reason code before retrying. Waiting for App means the controller is protecting the release order while the App candidate clears its checks. Waiting for CI or an artifact asks for the exact candidate workflow result. A busy release lock asks for a later check after the other host operation finishes. A failure or recovery reconciliation flag calls for reviewing the protected host journal and current deployment receipt before any restart.
+
+The phase durations measure completed controller operations. Use the workflow jobs to inspect queue time, CI, packaging and publication. A stalled release needs investigation. A superseded candidate yields to the current one.
+
+A stale Performance sample is labelled after 15 minutes. It remains available for historical diagnosis. Compare equivalent measurement windows and vantage points before judging latency improvements.
+
+See the [performance and deployment closeout](https://github.com/Dev-Dyl-NZ/Bracket-App/blob/main/docs/PERFORMANCE-CLOSEOUT.md) for baseline and verification evidence.
